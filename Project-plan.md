@@ -4,7 +4,7 @@ The aim of this project is to assemble the genome of from the fruit Durian (Duri
 
 This diagram has been created to display with an overview of the methods that will be used and how everything is connected in this project:
 
-Workflow diagram
+Workflow diagram:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/images/Project_plan.png?raw=true)
 
 Some of the analyses will take longer time than others. For example the first assembly of the PacBio reads will take approximately 17 hours and if I decide to try to run the assembly with different parameters it would take a lot longer. Sine That is quite an essential analysis to progress in the project it can be seen as a bottleneck since it will be so time dependent.
