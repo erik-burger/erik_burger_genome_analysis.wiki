@@ -10,4 +10,4 @@ Ran canu on the raw data from pacbio also ran fastQC on the trimmed DNA reads fr
 Aligned the illumina DNA reads to the assembled sequence from canu using BWA and converted the output file (SAM) to a BAM file. Also started reading up about how to run pilon.
 
 ### 2020-04-03
-Sorted and indexed the aligned illumina reads using samtools. Used the result to improve the assembly from canu using pilon. 
+Sorted and indexed the aligned illumina reads using samtools. Used the result to improve the assembly from canu using pilon. Also ran FastQC on the untrimmed transcriptome illumina reads 
