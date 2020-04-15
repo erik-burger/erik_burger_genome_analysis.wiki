@@ -7,5 +7,7 @@ Finished the project plan and made soft links from the original data to my folde
 Ran canu on the raw data from pacbio also ran fastQC on the trimmed DNA reads from illumina.
 
 ### 2020-04-03
-Alligned the illumina DNA reads to the assembled sequence from canu using BWA and converted the output file (SAM) to a BAM file. Also started reading up about how to run pilon.
+Aligned the illumina DNA reads to the assembled sequence from canu using BWA and converted the output file (SAM) to a BAM file. Also started reading up about how to run pilon.
 
+### 2020-04-03
+Sorted and indexed the aligned illumina reads using samtools. Used the result to improve the assembly from canu using pilon. 
