@@ -9,11 +9,20 @@ Ran canu on the raw data from pacbio also ran fastQC on the trimmed DNA reads fr
 ### 2020-04-03
 Aligned the illumina DNA reads to the assembled sequence from canu using BWA and converted the output file (SAM) to a BAM file. Also started reading up about how to run pilon.
 
-### 2020-17-03
+### 2020-04-17
 Sorted and indexed the aligned illumina reads using samtools. Used the result to improve the assembly from canu using pilon. Also ran FastQC on the untrimmed transcriptome illumina reads 
 
-### 2020-21-03
+### 2020-04-21
 Ran Trimmomatic on the untrimmed RNA reads
 
-### 2020-22-03
+### 2020-03-22
 Ran multiQC on the fastQC result from the DNA  
+
+### 2020-04-23
+Trying to run tophat, but later changed to trying to run STAR
+
+### 2020-04-27
+Successfully ran STAR after a lot of trial and error.
+
+### 2020-04-28 
+Ran Trinity
