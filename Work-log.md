@@ -25,4 +25,4 @@ Trying to run tophat, but later changed to trying to run STAR
 Successfully ran STAR after a lot of trial and error.
 
 ### 2020-04-28 
-Ran Trinity
+Ran Trinity, read up on pipelines to run MAKER2 and found and downloaded proteome data for related species (Theobroma cacao and Gossypium australe).
