@@ -26,3 +26,6 @@ Successfully ran STAR after a lot of trial and error.
 
 ### 2020-04-28 
 Ran Trinity, read up on pipelines to run MAKER2 and found and downloaded proteome data for related species (Theobroma cacao and Gossypium australe).
+
+### 2020-04-29
+Started running the the Maker2 pipeline (step 1).
