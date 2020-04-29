@@ -31,3 +31,16 @@ A scaffold is a set of contigs that are in the correct order. Therefore is a sca
 ## What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small k-mer? And a big k-mer?
 
 K-mer a sequences of base pairs with length k. The benefits of choosing a small k-mer is that you are more sure to create overlap between the k-mer that will then allow you to create the de bruijn graph. Another benefit is that there will be fewer k-mer to store since less combinations will be possible to make. A problem with small k-mers is that they can overlap too much and make the de bruijn graph hard or impossible to solve, and example where this is really important is in repetitive regions but it can also be the case in other regions if the k is to small. the benefit of a big k-mer is that it can handle these repetitive regions really well since it can "reach" over them. Longer k-mer can also make the de bruijn graph easier to solve since it will have fewer options on how to traverse the graph. The storage of these k-mer can be a problem since there will be a lot of different combinations and that will take a lot of space. Another problem is that the k-mer can be too long so thet there is no overlap between the verticies and the de bruijn graph wont be solvable.
+
+## Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+
+This step takes bases with low sequence quality and try to look for overlaps that can elevate the quality.
+
+## How different do different assemblers perform for the same data?
+
+They can do very different since the algoritms and parameters can be different.
+
+## Can you see any other letter appart from AGTC in your assembly? If so, what are
+those?
+
+In the canu assembly there are only A,T,G and G. there could have been an N which means that there is a base there but we are not sure which. 
