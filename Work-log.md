@@ -30,8 +30,8 @@ Ran Trinity, read up on pipelines to run MAKER2 and found and downloaded proteom
 ### 2020-04-29
 Started running the the Maker2 pipeline (step 1).
 
-### 2020-05-05
+### 2020-05-04
 Continued with the maker2 pipeline
 
-### 2020-05-06
-Continued with the maker2 pipeline (had to stop due to maintenance on rackham)
+### 2020-05-05
+Continued with the maker2 pipeline (had to stop due to maintenance on rackham the folowing day)
