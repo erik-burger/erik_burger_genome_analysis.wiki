@@ -1,6 +1,6 @@
 # FastQC DNA
 
-FastQC is a quality control tool that gives information about NGS data. The result from FqastQC can be viewed in more detail in analyses/02_fastQC_illumina_DNA. The data scored really well in most of the thing that FastQC tested this may be due to that the data were trimmed and that it came from DNA and not RNA. FastQC warns a bit about the per base sequence content where it says that the GC content is about 30%-40%. This is probably true since that is around the same GC content that was observed in the assembly of the PacBio reads.
+FastQC is a quality control tool that gives information about NGS data. The result from FastQC can be viewed in more detail in analyses/02_fastQC_illumina_DNA. The data scored really well in most of the thing that FastQC tested this may be due to that the data were trimmed and that it came from DNA and not RNA. FastQC warns a bit about the per base sequence content where it says that the GC content is about 30%-40%. This is probably true since that is around the same GC content that was observed in the assembly of the PacBio reads.
 
 # Questions
 
