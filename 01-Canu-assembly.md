@@ -1,6 +1,6 @@
 # Canu
 
-Canu is a program that can do multiple things on raw reads from mostly PabBio and Oxford Nanopore reads. It can do QC, correction, trimming and most importantly assembly. From canu a report file is given which shows data achieved from the differents steps in the canu pipeline. This data is shown in histograms and tables. But since this data is from the intermediate steps it doesn't give much information about the output quality but more about the input quality. To gain more information about the quality output Quast was used. Quast was also used to compare my alignment to the one created in the paper.<br> 
+Canu is a program that can do multiple things on raw reads from mostly PabBio and Oxford Nanopore reads. It can do QC, correction, trimming and most importantly assembly. From canu a report file is given which shows data achieved from the differents steps in the canu pipeline. This data is shown in histograms and tables. But since this data is from the intermediate steps it doesn't give much information about the output quality but more about the input quality. To gain more information about the quality output Quast was used. Quast was also used to compare my alignment to the one created in the paper. Mummerplot was also used to comapre my sequence to the one deirved form the paper.<br> 
 <br>
 The full result from Quast can be found in the analysis folder but some interesting results will be discussed here.<br> 
 <br>
