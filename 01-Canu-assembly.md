@@ -2,7 +2,7 @@
 
 Canu is a program that can do multiple things on raw reads from mostly PabBio and Oxford Nanopore reads. It can do QC, correction, trimming and most importantly assembly. From canu a report file is given which shows data achieved from the differents steps in the canu pipeline. This data is shown in histograms and tables. But since this data is from the intermediate steps it doesn't give much information about the output quality but more about the input quality. To gain more information about the quality output Quast was used. Quast was also used to compare my alignment to the one created in the paper.<br> 
 <br>
-The full result from Quast can be found in the analysis folder but some important will be discussed here.<br> 
+The full result from Quast can be found in the analysis folder but some interesting results will be discussed here.<br> 
 <br>
 The N50 score of this assembly is 380820 and the N70 is 24104 this is quite good since that means that there are many quite long contigs in the assembly. When comparing to the assembly from the paper the GC percentage is the same (30.98%) which is good. Something that is a bit troubling is that the total length of the reference  (26551601) is a lot smaller than the one achieved in this assembly (37590953) this is a difference on more than 10 million base pairs. 
 
