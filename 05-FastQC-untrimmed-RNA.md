@@ -8,6 +8,7 @@ Forward read:
 Reverse read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/05_pre_trim_FastQC_transcript/SRR6040095_scaffold_06.2.png?raw=true)
 
+
 # Questions
 Some of the questions that apply for FastQC in general are answered in the page 02 FastQC DNA
 ## How is the quality of your data?
