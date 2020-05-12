@@ -35,3 +35,15 @@ Continued with the maker2 pipeline
 
 ### 2020-05-05
 Continued with the maker2 pipeline (had to stop due to maintenance on rackham the folowing day)
+
+### 2020-05-07
+Wiki work
+
+### 2020-05-08
+Wiki work
+
+### 2020-05-11
+Wiki work
+
+### 2020-05-12
+Wiki work
