@@ -7,4 +7,4 @@ There were small changes after this analysis compared to before. The N50 value i
 Result from mummerplot:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/04_pilon_assembly/mummer_pilon_assesment.png?raw=true)
 
-The plot looks very similar to previously, but there seams to be a bit fewer points in the plot. This can be due to that some missasemblies has been corrected and therefore doesn't match falsely with the reference genome. Otherwise no big change is to be observed, the diagonal is still there and the cluttered part is still present (tis was all discussed in 01 Canu assembly).
+The plot looks very similar to previously, but it seams to be a bit fewer points in the plot. This can be due to that some missasemblies has been corrected and therefore doesn't match falsely with the reference genome. Otherwise no big change is to be observed, the diagonal is still there and the cluttered part is still present (tis was all discussed in 01 Canu assembly).
