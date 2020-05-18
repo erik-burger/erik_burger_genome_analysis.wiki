@@ -14,6 +14,5 @@ Some of the questions that apply for FastQC in general are answered in the page 
 ## How is the quality of your data?
 The quality is quite poor but this is since this is raw reads that has not been trimmed.
 
-## What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+## What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 What generates issues is that some bases with low quality score is present and that some adapters that are left from the illumina sequencing still can be present.
