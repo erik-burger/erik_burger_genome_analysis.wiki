@@ -66,3 +66,12 @@ Nothing much to say here, quite good result
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156067/SRR6156067_scaffold_06.1.png?raw=true)
 ### Reverse read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156067/SRR6156067_scaffold_06.2.png?raw=true)
+
+## SRR6156069 (Aril Monthong)
+This result is worse than the other two form Monthong but still the result is not that bad. There are some dips in the per base sequence quality, this can be due to low score in the FASTQ file in that region. 
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156069/SRR6156069_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156069/SRR6156069_scaffold_06.2.png?raw=true)
+
