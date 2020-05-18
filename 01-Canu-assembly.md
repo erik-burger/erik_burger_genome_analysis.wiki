@@ -4,7 +4,7 @@ Canu is a program that can do multiple things on raw reads from mostly PabBio an
 <br>
 The full result from Quast can be found in the analysis folder but some interesting results will be discussed here.<br> 
 <br>
-The N50 score of this assembly is 380820 and the N70 is 24104 this is quite good since that means that there are many quite long contigs in the assembly. When comparing to the assembly from the paper the GC percentage is the same (30.98%) which is good. Something that is a bit troubling is that the total length of the reference  (26551601) is a lot smaller than the one achieved in this assembly (37590953) this is a difference on more than 10 million base pairs. 
+The N50 score of this assembly is 380820 and the N70 is 24104 this is quite good since that means that there are many quite long contigs in the assembly. When comparing to the assembly from the paper the GC percentage is the same (30.98%) which is good. Something that is a bit troubling is that the total length of the reference  (26551601) is a lot smaller than the one achieved in this assembly (37590953) this is a difference on more than 10 million base pairs. This can be due to that the quality threshold for accepting a sequence is lower in our analysis that in the analysis made in the paper, therefore more dna is collected. Another reason can be that the data from the paper as gone through more steps of trimming and therefore is shorter, more about this later.
 
 Result from mummerplot:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/01_canu_pacbio_assembly/mummer_canu_assesment.png?raw=true)
