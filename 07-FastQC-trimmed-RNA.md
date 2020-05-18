@@ -75,3 +75,5 @@ This result is worse than the other two form Monthong but still the result is no
 ### Reverse read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156069/SRR6156069_scaffold_06.2.png?raw=true)
 
+## General discussion
+The reads looks good and the reads that got trimmed by me does not seam to be any worse than the given trimmed reads. However some reads bad in some test and it's hard to know if these could have an affect in further analysis so therefore extra cation will be taken with these analysis.
