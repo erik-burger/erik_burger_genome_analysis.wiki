@@ -26,3 +26,43 @@ This result looks really good for both reads with a lot of the test being accept
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040097/SRR6040097_scaffold_06.1.png?raw=true)
 ### Reverse read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040097/SRR6040097_scaffold_06.2.png?raw=true)
+
+## SRR6040092 (Leaf Musang King)
+There isn't much to say about this result that hasn't been written before it scored quite good overall compared to the other reads.
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040092/SRR6040092_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040092/SRR6040092_scaffold_06.2.png?raw=true)
+
+## SRR6040093 (Root Musang King)
+These results are really good since only one test gave a bad result, the reason of this may be a well performed trimming or just luck during the sequencing.
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040093/SRR6040093_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040093/SRR6040093_scaffold_06.2.png?raw=true)
+
+## SRR6040096 (Stem Musang King)
+This result is a bit worse than the previous one but still quite good with a high per base sequence quality and quite few test that scored badly.  
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040096/SRR6040096_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040096/SRR6040096_scaffold_06.2.png?raw=true)
+
+## SRR6156066 (Aril Monthong)
+The forward read scored really high in per base sequence quality and the reverse read did also score okay. In the other test nothing stands out compared to before.
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156066/SRR6156066_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156066/SRR6156066_scaffold_06.2.png?raw=true)
+
+## SRR6156067 (Aril Monthong)
+Nothing much to say here, quite good result
+
+### Forward read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156067/SRR6156067_scaffold_06.1.png?raw=true)
+### Reverse read:
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156067/SRR6156067_scaffold_06.2.png?raw=true)
