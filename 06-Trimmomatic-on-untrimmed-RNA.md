@@ -1,5 +1,5 @@
 # 06 Trimmomatic on untrimmed RNA
-Trimmomatic is a tool that trims and crops FASTQ data and can also remove adapter. I can be run on both singe end and pair end reads. I this analysis pair end reads were selected since the data were pair end reads. The parameters chosen were LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36 an explanation of these parameters will be provided in the questions section. The tool was used on the untrimmed data with id SRR6040095. The result ws then analysed using FastQC, more on that in 07 FastQC trimmed RNA.
+Trimmomatic is a tool that trims and crops FASTQ data and can also remove adapter. I can be run on both singe end and pair end reads. I this analysis pair end reads were selected since the data were pair end reads. The parameters chosen were LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36 an explanation of these parameters will be provided in the questions section. The tool was used on the untrimmed data with run-id SRR6040095. The result ws then analysed using FastQC, more on that in 07 FastQC trimmed RNA.
 
 # Questions 
 ## How many reads have been discarded after trimming?
