@@ -1,5 +1,5 @@
 #  08 STAR alignment
-The alignment of the RNA-seq reads was done using STAR
+The alignment of the RNA-seq reads was done using STAR. STAR aligns RNA-seq to a reference, the problem with doing this is that that the reference genome contains introns that are no longer present in the RNA and therefore the reads may need to be split to align properly to the reference. STAR is able to detect these cases and do the splitting. STAR can also to some degree align RNA to the reference event hough some parts of an adaptor from illumina is still present tin the RNA or if there is a mismatch to the reference. 
 
 ## Questions:
 ### What percentage of your reads map back to your contigs? Why do you think that is?
