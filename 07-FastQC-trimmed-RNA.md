@@ -77,3 +77,11 @@ This result is worse than the other two form Monthong but still the result is no
 
 ## General discussion
 The reads looks good and the reads that got trimmed by me does not seam to be any worse than the given trimmed reads. However some reads bad in some test and it's hard to know if these could have an affect in further analysis so therefore extra cation will be taken with these analysis.
+
+# Questions
+Some of the questions that apply for FastQC in general are answered in the page 02 FastQC DNA
+## How is the quality of your data?
+The quality is quite good, the trimming of the reads did improve the overall quality of the data. In some of the tests the reads scored poorly so maybe another trimming with different parameter could be needed, but due to time and the fact that the reads look quite good, these reads will be used in further analyses.
+
+## What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+What generates issues is that some bases with low quality score is present and that some adapters may be left from the illumina sequencing. This can lead to that the reads align worse to regions that are the correct places that they should align to and therefore information may be lost or false.
