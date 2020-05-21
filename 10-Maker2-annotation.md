@@ -1,3 +1,2 @@
 # 10 Maker2 annotation
-The annotation was done by following an pipeline online. My pipeline was also written in the file erik_burger_genome_analysis/code/10_Maker2_annotation.md. A multiple predictors were trained and the combined to annotate the genome.
-
+Maker2 is a pipeline for annotating a genome. This is done by training multiple models on the genome, it's transcriptome and also proteomes from other closely related species. To train my models i used the assembled genome from pilon, the transcriptome from SRR6040092 and the proteome from Theobroma Cacao (UP000026915) and Gossypium Australe (UP000325315). My pipeline i written in the file erik_burger_genome_analysis/code/10_Maker2_annotation.md
