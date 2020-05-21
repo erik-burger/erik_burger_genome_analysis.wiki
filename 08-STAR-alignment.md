@@ -27,7 +27,7 @@ No percentage of this can be found since we don't know at this point what is a g
 
 ### How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 
-this can not be answered due to that we don't know what is a gene and what isn't.
+This can not be answered due to that we don't know what is a gene and what isn't.
 
 ### What do you interpret from your read coverage differences across the genome?
 
