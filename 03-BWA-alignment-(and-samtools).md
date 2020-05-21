@@ -1,6 +1,6 @@
 # 03 BWA alignment
 
-BWA was used to align the DNA illumina reads to the created assembly of the PacBio reads. BWA outputs a SAM file but to run the pilon assembly in the newt step a sorted BAM file is needed. SAMtools was used to to this conversion and sorting.
+BWA was used to align the DNA illumina reads to the created assembly of the PacBio reads. BWA mapps shorter divergent reads to a reference genome. In this case the DNA illumina reads were mapped to the assembled genome form 01. BWA outputs a SAM file but to run the pilon assembly in the next step a sorted BAM file is needed. SAMtools was used to to this conversion and sorting.
 
 # Questions (related to SAMtools)
 
