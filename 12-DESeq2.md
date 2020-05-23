@@ -1,1 +1,2 @@
 # 12 DESeq2 
+I decided to one comparison of the expression between the aril from the Musang King against the aril of Monthong and another comparison between the aril from the Musang King and it's leaf. The comparisons was made using DESeq2. The two R scripts are named 12_DESeq_aril_vs_aril.R and 12_DESeq_aril_vs_leaf.R and are located in the code folder. Both these scripts load the results from the relevant runs/samples from Htseq 
