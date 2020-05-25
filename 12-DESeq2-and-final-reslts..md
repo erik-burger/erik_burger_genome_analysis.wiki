@@ -2,7 +2,7 @@
 I decided to one comparison of the expression between the aril from the Musang King against the aril of Monthong and another comparison between the aril from the Musang King and it's leaf. The comparisons was made using DESeq2. The two R scripts are named 12_DESeq_aril_vs_aril.R and 12_DESeq_aril_vs_leaf.R and are located in the code folder. Both these scripts load the results from the relevant runs/samples from Htseq. The aril vs aril script loads the runs SRR6040094, SRR6040095 and SRR6040097 from Musang King and runs SRR6156066, SRR6156067, SRR6156069 from Monthong. The aril vs leaf loads the runs SRR6040094, SRR6040095 and SRR6040097 from Musang King aril and SRR6040092 from Musang King leaf. The results were then trimmed by removing the results with a obtained p-value over 0.05. These remaining results were run through a pythons script (/code/12_protein_identification.py). This script assign the name of the result to a sequence name from the maker annotation and puts the resulting sequence in a CVS file together with its obtained p-value and its log2FoldChange. The cvs file opened in excel to be able to sort the results on log2FoldChange. The sequences with the biggest fold change were blasted to see to what genes they could be related ant by that also function.
 
 ## Aril vs aril 
-To visualise the difference between the two arils a MA plot was created. It plots the log2 fold change on the y-axis and the mean of the normalisation on the x-axis. From this plot we can se that the a lot of the expressed genes doesn't differ between the two samples but there are also some genes that differ quite a lot between the two samples. This means that there are some big differences between the two arils.
+To visualise the difference between the two arils a MA plot was created. It plots the log2 fold change on the y-axis and the mean of the normalisation on the x-axis. From this plot we can see that the a lot of the expressed genes doesn't differ between the two samples but there are also some genes that differ quite a lot between the two samples. This means that there are some big differences between the two arils.
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/12_DESeq/aril_vs_aril_images/MA%20plot%20.png?raw=true)
   
 I decided also to plot the distribution of the p-value for each gene comparison to see how the significancy look over the genes. As shown in the plot, the majority of the samples does not vary significantly. This can be due to too little input data. If more data was obtained more genes would score a smaller p-value.
@@ -59,7 +59,14 @@ These results where not as good as the one in the other table. Some sequences co
 
 
 ## Aril vs leaf
-To visualise the difference between the aril and the leaf a MA plot was created just like in the case when the two arils were compared. From this plot we can se that the a lot of the expressed genes doesn't differ between the two samples but there are also some genes that differ quite a lot between the two samples. This means that there are some big differences between the two arils.
+To visualise the difference between the aril and the leaf a MA plot was created just like in the case when the two arils were compared. The distribution of 2log fold change is a bit bigger than in the other comparison which indicated that there may be a bigger difference in expression between the leaf and the aril of the same tree than between two arils of different cultivars. 
 
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/12_DESeq/aril_vs_leaf_images/MA%20plot%20.png?raw=true)
 
+The p-value distribution was also plotted for this comparison. Here we can se that there are quite many significant results.
+
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/12_DESeq/aril_vs_leaf_images/Pvalue%20distribution.png?raw=true) 
+
+A PCA was also done for this comparison and we can se here that they are separate, it's hard to say much about this since there was only one sample from the leaf.
+
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/12_DESeq/aril_vs_leaf_images/PCA.png?raw=true)
