@@ -92,3 +92,9 @@ Highest expressed genes in aril from Musang King compared to leaf from Musang Ki
 | 6,63298523      | 0,00142283 | [MAY01910.1](https://www.ncbi.nlm.nih.gov/protein/MAY01910.1?report=genbank&log$=protalign&blast_rank=1&RID=CNBAZF6A014 "Show report for MAY01910.1")              | 65%      | 1.2     | FAD-dependent oxidoreductase \[Gammaproteobacteria bacterium\]                  |
 | 6,47308407      | 1,42E-06   | [XP\_022738436.1](https://www.ncbi.nlm.nih.gov/protein/XP_022738436.1?report=genbank&log$=protalign&blast_rank=1&RID=CNBAZF6A014 "Show report for XP_022738436.1") | 100%     | 0       | nuclear intron maturase 2, mitochondrial-like \[Durio zibethinus\]              |
 | 6,44589322      | 0,0206303  | [XP\_022737602.1](https://www.ncbi.nlm.nih.gov/protein/XP_022737602.1?report=genbank&log$=protalign&blast_rank=1&RID=CNBAZF6A014 "Show report for XP_022737602.1") | 100%     | 1e-11   | protein YABBY 4-like \[Durio zibethinus\]                                       |
+
+There aren't many new phenomena in these results, there are some results with low indetity, and one missing result. One interesting thing about this result is that one gene comes from a bacteria, this can be due to some contamination but also that a horizontal gene transfer has occurred from this bacteria and therefore it's found here.
+
+
+Highest expressed genes in leaf from Musang King compared to aril from Musang King:
+
