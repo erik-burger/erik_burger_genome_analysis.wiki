@@ -118,3 +118,19 @@ Highest expressed genes in leaf from Musang King compared to aril from Musang Ki
 
 Theses results have nothing interesting that we haven't seen before. A analysis of the result can be found in the analysis page.
 
+# Questions
+## How do the different samples and replicates cluster together?
+The samples cluster together and as shown in the PCAs created they can be separated.
+
+## What effect and implications has the p-value selection in the expression results?
+P-vale helps us be more sure of the statistical significancy of our result but, we may miss some results that could give us new knowledge but due to hight p-value they are removed.
+
+## What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
+q-value is a statistic to measure false discovery rate and p-value is a statistic to measure false positive rate. This means that the q-value is a p-value that has been adjusted to the false discovery rate. You can use both to determine statistical significancy but int this case the p-value is more useful.
+
+## Do you need a normalization step? What would you normalize against? Does DESeq do it?
+The normalization step is needed to more easily compare different results since the range of the data can vary a lot. You normalize the data to itself. DESeq does it.
+
+## What would you do to increase the statistical power of your expression analysis?
+Increase the number of samples.
+
