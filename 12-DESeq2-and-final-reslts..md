@@ -54,3 +54,12 @@ Highest expressed genes in aril from Monthong compared to aril from Musang King:
 | \-5,2575302     | 0,00650487 | [XP\_022737951.1](https://www.ncbi.nlm.nih.gov/protein/XP_022737951.1?report=genbank&log$=protalign&blast_rank=1&RID=CN7T7C5P014 "Show report for XP_022737951.1") | 100%     | 2e-06    | classical arabinogalactan protein 7-like \[Durio zibethinus\]            |
 | \-5,207302      | 0,00625259 | No significant similarity found.                                                                                                                                   |          |
 | \-5,1079614     | 0,00045736 | No significant similarity found.                                                                                                                                   |          |
+
+These results where not as good as the one in the other table. Some sequences couldn't find any match, this can be due to multiple reasons. One reason can be that this is completely new gene that hasn't been discovered before. Another reason can be that this isn't a gene at all and that there is some error in the matching of the reads or that there is some other error earlier in this whole pipeline. There are also some results with low identity and i wrote about what that could mean earlier. 
+
+
+## Aril vs leaf
+To visualise the difference between the aril and the leaf a MA plot was created just like in the case when the two arils were compared. From this plot we can se that the a lot of the expressed genes doesn't differ between the two samples but there are also some genes that differ quite a lot between the two samples. This means that there are some big differences between the two arils.
+
+![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/12_DESeq/aril_vs_leaf_images/MA%20plot%20.png?raw=true)
+
