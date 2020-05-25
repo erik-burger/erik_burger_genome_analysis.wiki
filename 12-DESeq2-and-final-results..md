@@ -116,7 +116,7 @@ Highest expressed genes in leaf from Musang King compared to aril from Musang Ki
 | \-7,9979006     | 4,68E-18   | [XP\_022736606.1](https://www.ncbi.nlm.nih.gov/protein/XP_022736606.1?report=genbank&log$=protalign&blast_rank=1&RID=CN9VD1C2016 "Show report for XP_022736606.1") | 99%      | 0       | pentatricopeptide repeat-containing protein At1g32415, mitochondrial \[Durio zibethinus\] |
 | \-7,9351307     | 0,00073767 | [XP\_022737598.1](https://www.ncbi.nlm.nih.gov/protein/XP_022737598.1?report=genbank&log$=protalign&blast_rank=1&RID=CN9VD1C2016 "Show report for XP_022737598.1") | 100%     | 3e-137  | peroxidase 31-like \[Durio zibethinus\]                                                   |
 
-Theses results have nothing interesting that we haven't seen before. A analysis of the result can be found in the analysis page.
+Theses results have nothing interesting that we haven't seen before. A analysis of the result can be found in the final analysis page.
 
 # Questions
 ## How do the different samples and replicates cluster together?
