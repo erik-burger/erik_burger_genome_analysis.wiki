@@ -45,7 +45,6 @@ This step takes bases with low sequence quality and try to look for overlaps tha
 
 They can do very different since the algorithms and parameters can be different.
 
-## Can you see any other letter apart from AGTC in your assembly? If so, what are
-those?
+## Can you see any other letter apart from AGTC in your assembly? If so, what are those?
 
 In the canu assembly there are only A,T,G and G. There could have been an N which means that there is a base there but we are not sure which. 
