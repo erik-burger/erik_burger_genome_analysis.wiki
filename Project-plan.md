@@ -1,6 +1,6 @@
 # erik_burger_genome_analysis
 
-This project is based on the paper _The draft genome of tropical fruit durian (Durio zibethinus)_ (aka group 5).  
+This project is based on the paper _The draft genome of tropical fruit durian (Durio zibethinus)_ (aka group 5) and have chosen to work with scaffold 6.  
 
 The goal of this project is to assemble the genome of from the fruit Durian (Durio zibethinus) and then to annotate the genome. The transcriptome from different parts of the fruit will be assembled to study the differences in expression and find the genes that differ the most between the different parts.
 
