@@ -8,12 +8,12 @@ Base sequence quality for forward read:
 Base sequence quality for rewerse read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/02_fastQC_illumina_DNA/SRR6058604_scaffold_06.2P.png?raw=true)
 
-The per base sequency is really high in both reads whith a small "dip" in the end. This is to be expected due to the nature of illumina sequencing.
+The per base sequency is really high in both reads with a small "dip" in the end. This is to be expected due to the nature of illumina sequencing.
 
 # Questions
 
 ## What is the structure of a FASTQ file?
-A FASTQ file is a text file which in the top shows information to identify the sequence. Then there the nucleotide sequence containing A, T, G, C or N. Below the sequence is the quality score written, these scores are encoded so that the scores can be written as one character. There are different scoring systems that have different characters.
+A FASTQ file is a text file which in the top shows information to identify the sequence. Then the nucleotide sequence containing A, T, G, C or N. Below the sequence is the quality score written, these scores are encoded so that the scores can be written as one character. There are different scoring systems that have different characters. (There is one system that uses emojis see https://fastqe.com/ for more info :) )
 
 ## How is the quality of the data stored in the FASTQ files? How are paired reads identified?
 
