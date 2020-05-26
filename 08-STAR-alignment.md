@@ -19,7 +19,7 @@ The reason why not 100% of the reads are matched can be because the genome is no
 
 ### What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
-There can be multiple splice variants of a gene and therefore the mRNA that comes from the same gene can map differently and therefore the mRNA can match improperly. This differ between procaryotic and eucaryotic projects because a lot of procaryotic organisms don't have introns
+There can be multiple splice variants of a gene and therefore the mRNA that comes from the same gene can map differently and therefore the mRNA can match improperly. This differ between procaryotic and eucaryotic projects because a lot of procaryotic organisms don't have introns while eucaryotic organisms do.
 
 ### What percentage of reads map to genes?
 
@@ -28,9 +28,3 @@ No percentage of this can be found since we don't know at this point what is a g
 ### How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 
 This can not be answered due to that we don't know what is a gene and what isn't.
-
-### What do you interpret from your read coverage differences across the genome?
-
-
-### Do you see big differences between replicates?
-
