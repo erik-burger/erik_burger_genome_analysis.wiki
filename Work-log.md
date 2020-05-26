@@ -47,3 +47,6 @@ Wiki work
 
 ### 2020-05-12
 Wiki work
+
+### 2020-05-13 - 2020-05-26
+Htseq, Deseq, final analysis and wiki work
