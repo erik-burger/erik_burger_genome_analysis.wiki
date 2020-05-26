@@ -1,6 +1,6 @@
 # 04 pilon assembly
 
-Pilon is a tool that is used to improve assemblies by adding additional low divergent reads. The inputs are a FASTA file with the assembly that shall be improved and a BAM file containing reads aligned to the FASTA file. The result of the assembly was analyzed using Quast and and mummerplot by comparing this result with the assembly that the authors of the paper did. 
+Pilon is a tool that is used to improve assemblies by adding additional low divergent reads. The inputs are a FASTA file with the assembly that shall be improved and a BAM file containing reads aligned to the FASTA file. The result of the assembly was analysed using Quast and and mummerplot by comparing this result with the assembly that the authors of the paper did. 
 
 There were small changes after this analysis compared to before. The N50 value is almost the same as before but with a slight decrease from 380820 to 380517, the same is for the N70 value with a change from 24104 to 24056. This decrease may  be due to some trimming made by pilon that shorten the contigs. Pilon has also the ability to open gaps where it seams needed, so that could also have an effect on the N50 and N75 values. The assembly is almost completely unchanged, the biggest difference between the two assemblies is the change in number of misassemblies. The mismatches per 100 kbp changed from 349.80 to 304.77 which is a decrease by ≈ 13%. The GC content is 30.98% which is the same as before and also equal to the GC content of the assembly fro the paper.
 
