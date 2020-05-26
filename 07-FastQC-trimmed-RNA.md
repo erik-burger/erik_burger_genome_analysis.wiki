@@ -3,7 +3,7 @@
 FastQC is a quality control tool that gives information about NGS data. The result from FastQC can be viewed in more detail in analyses/07_trim_FastQC_RNA. FastQC was run on all the trimmed reads provided and the trimmed reads from 06. 
 
 ## SRR6040095 (Aril Musang King)
-Starting with the result from the reads that were trimmed by me. As shown i the images below the per base sequence quality is quite good and but the forward reads scored quite poorly on the other tests but it scored better than before the trimming which is good. The reverse reads scored worse on the sequence length distribution test than before the trimming but the per sequence base quality is better which is good. The reason on why the sequence length distribution is worse after the trimming can be du to that the trimming created more smaller fragments than before.
+Starting with the result from the reads that were trimmed by me. As shown in the images below the per base sequence quality is quite good and but the forward reads scored quite poorly on the other tests but it scored better than before the trimming which is good. The reverse reads scored worse on the sequence length distribution test than before the trimming but the per sequence base quality is better which is good. The reason on why the sequence length distribution is worse after the trimming can be du to that the trimming created more smaller fragments than before.
 
 ### Forward read:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6040095/SRR6040095_scaffold_06_forward.png?raw=true)
@@ -76,7 +76,7 @@ This result is worse than the other two form Monthong but still the result is no
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/07_trim_FastQC_RNA/SRR6156069/SRR6156069_scaffold_06.2.png?raw=true)
 
 ## General discussion
-The reads looks good and the reads that got trimmed by me does not seam to be any worse than the given trimmed reads. However some reads bad in some test and it's hard to know if these could have an affect in further analysis so therefore extra cation will be taken with these analysis.
+The reads looks good and the reads that got trimmed by me does not seam to be any worse than the given trimmed reads. However some reads scored bad in some test and it's hard to know if these could have an affect in further analysis so therefore extra cation will be taken with these reads.
 
 # Questions
 Some of the questions that apply for FastQC in general are answered in the page 02 FastQC DNA
