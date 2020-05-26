@@ -1,10 +1,10 @@
 # Canu
 
-Canu is a program that can do multiple things on raw reads from mostly PabBio and Oxford Nanopore reads. It can do QC, correction, trimming and most importantly assembly. From canu a report file is given which shows data achieved from the differents steps in the canu pipeline. This data is shown in histograms and tables. But since this data is from the intermediate steps it doesn't give much information about the output quality but more about the input quality. To gain more information about the quality output Quast was used. Quast was also used to compare my assembly to the one created in the paper. Mummerplot was also used to comapre my sequence to the one deirved form the paper.<br> 
+Canu is a program that can do multiple things on raw reads from mostly PabBio and Oxford Nanopore reads. It can do QC, correction, trimming and most importantly assembly. From canu a report file is given which shows data achieved from the different steps in the canu pipeline. This data is shown in histograms and tables. But since this data is from the intermediate steps it doesn't give much information about the output quality but more about the input quality. To gain more information about the quality output Quast was used. Quast was also used to compare my assembly to the one created in the paper. Mummerplot was also used to compare my sequence to the one derived form the paper.<br> 
 <br>
-The full result from Quast can be found in the analysis folder but some interesting results will be discussed here.<br> 
+The full result from Quast can be found in the analyses/01_canu_pacbio_assembly/ folder but some interesting results will be discussed here.<br> 
 <br>
-The N50 score of this assembly is 380820 and the N70 is 24104 this is quite good since that means that there are many quite long contigs in the assembly. When comparing to the assembly from the paper the GC percentage is the same (30.98%) which is good. Something that is a bit troubling is that the total length of the reference  (26551601) is a lot smaller than the one achieved in this assembly (37590953) this is a difference on more than 10 million base pairs. This can be due to that the quality threshold for accepting a sequence is lower in our analysis that in the analysis made in the paper, therefore more dna is collected. Another reason can be that the data from the paper as gone through more steps of trimming and therefore is shorter, more about this later.
+The N50 score of this assembly is 380820 and the N70 is 24104 this is quite good since that means that there are many quite long contigs in the assembly. When comparing to the assembly from the paper the GC percentage is the same (30.98%) which is good. Something that is a bit troubling is that the total length of the reference  (26551601) is a lot smaller than the one achieved in this assembly (37590953) this is a difference on more than 10 million base pairs. This can be due to that the quality threshold for accepting a sequence is lower in our analysis that in the analysis made in the paper, therefore more DNA is collected. Another reason can be that the data from the paper as gone through more steps of trimming and therefore is shorter, more about this later.
 
 Result from mummerplot:
 ![](https://github.com/erik-burger/erik_burger_genome_analysis/blob/master/analyses/01_canu_pacbio_assembly/mummer_canu_assesment.png?raw=true)
@@ -23,7 +23,7 @@ The steps that generate information in the report file from canu are: CORRECTION
 
 ## How many contigs do you expect? How many do you obtain?
 
-I hoped to get as as many contigs as there are chomosomes in durain, but since that isn't realistic i expected to get more than that. In total i obtained 989 contigs which is more than i thought.
+I hoped to get as as many contigs as there are chromosomes in durain, but since that isn't realistic i expected to get more than that. In total i obtained 989 contigs which is more than i thought.
 
 ## What is the difference between a ‘contig’ and a ‘unitig’?
 
@@ -35,7 +35,7 @@ A scaffold is a set of contigs that are in the correct order. Therefore is a sca
 
 ## What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small k-mer? And a big k-mer?
 
-K-mer a sequences of base pairs with length k. The benefits of choosing a small k-mer is that you are more sure to create overlap between the k-mer that will then allow you to create the de bruijn graph. Another benefit is that there will be fewer k-mer to store since less combinations will be possible to make. A problem with small k-mers is that they can overlap too much and make the de bruijn graph hard or impossible to solve. A example where this is really important is in repetitive regions but it can also be the case in other regions if the k is to small. the benefit of a big k-mer is that it can handle these repetitive regions really well since it can "reach" over them. Longer k-mer can also make the de bruijn graph easier to solve since it will have fewer options on how to traverse the graph. The storage of these k-mer can be a problem since there will be a lot of different combinations and that will take a lot of space. Another problem is that the k-mer can be too long so that there is no overlap between the verticies and the de bruijn graph wont be solvable.
+K-mer a sequences of base pairs with length k. The benefits of choosing a small k-mer is that you are more sure to create overlap between the k-mer that will then allow you to create the de bruijn graph. Another benefit is that there will be fewer k-mer to store since less combinations will be possible to make. A problem with small k-mers is that they can overlap too much and make the de bruijn graph hard or impossible to solve. A example where this is really important is in repetitive regions but it can also be the case in other regions if the k is to small. the benefit of a big k-mer is that it can handle these repetitive regions really well since it can "reach" over them. Longer k-mer can also make the de bruijn graph easier to solve since it will have fewer options on how to traverse the graph. The storage of these k-mer can be a problem since there will be a lot of different combinations and that will take a lot of space. Another problem is that the k-mer can be too long so that there is no overlap between the vertices and the de bruijn graph wont be solvable.
 
 ## Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 
@@ -43,9 +43,9 @@ This step takes bases with low sequence quality and try to look for overlaps tha
 
 ## How different do different assemblers perform for the same data?
 
-They can do very different since the algoritms and parameters can be different.
+They can do very different since the algorithms and parameters can be different.
 
-## Can you see any other letter appart from AGTC in your assembly? If so, what are
+## Can you see any other letter apart from AGTC in your assembly? If so, what are
 those?
 
 In the canu assembly there are only A,T,G and G. There could have been an N which means that there is a base there but we are not sure which. 
